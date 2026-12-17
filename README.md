@@ -27,10 +27,6 @@ Welcome to my data analysis portfolio! This repository showcases projects that d
 - [Data Visualization as Storytelling](tableau/data-visualization-storytelling)
 - [Fast Food Industry Analysis](tableau/fast-food-industry-analysis)
 
-## Python Projects:
-
-## SQL Projects:
-
 ## Connect With Me:
 - **LinkedIn:** www.linkedin.com/in/anagarg/
 - **Email:** anagarg30@gmail.com
